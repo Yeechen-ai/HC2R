@@ -5,6 +5,7 @@
 ```bash
 python load_saved_model.py --ablation "Full"
 ```
+The download link of the sample dataset is available at [](https://pan.quark.cn/s/cd19d901392a (access code：MSQw)). Upon completion of the download, place the dataset files in the ./dataset-dorec directory.
 
 ## Output
 
