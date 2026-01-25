@@ -1,4 +1,4 @@
-# HC2R Model Inference
+# HC2R
 
 ## Running the Model
 
